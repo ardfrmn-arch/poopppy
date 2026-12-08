@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">NutriPop</string>
+    <string name="tab_today">Hari Ini</string>
+    <string name="tab_menu">Menu</string>
+    <string name="tab_simulation">Simulasi</string>
+    <string name="tab_ai_info">AI &amp; Info</string>
+    <string name="tab_progress">Progres</string>
+    <string name="action_edit_profile">Edit Profil</string>
+    <string name="action_add_manual_log">Tambah Log Manual</string>
+    <string name="action_mark_eaten">Sudah Dimakan</string>
+    <string name="action_eaten_done">Tercatat</string>
+    <string name="action_swap_menu">Tukar</string>
+    <string name="action_reshuffle_plan">Acak Ulang Jadwal</string>
+    <string name="action_log_today">Catat ke Hari Ini</string>
+    <string name="action_apply_profile">Terapkan ke Profil Saya</string>
+    <string name="action_analyze_calories">Analisis Kalori</string>
+    <string name="action_save_to_today">Simpan ke Log Hari Ini</string>
+    <string name="action_export_json">Ekspor Data (JSON)</string>
+    <string name="action_import_json">Impor Data (JSON)</string>
+    <string name="action_reset_default">Reset Data Default</string>
+</resources>
